@@ -1,0 +1,117 @@
+
+/* Basic external CSS for the assignment page. Keep in same folder as index.html */
+
+/* Reset-ish */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body { height: 100%; font-family: Arial, Helvetica, sans-serif; color: #222; background: #f7f7f7; }
+
+/* Layout */
+.site-header {
+  background: #0d6efd;
+  color: #fff;
+  padding: 18px 12px;
+}
+.header-inner {
+  max-width: 900px;
+  margin: 0 auto;
+
+
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+.photo {
+  width: 92px;
+  height: 92px;
+  background: rgba(255,255,255,0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-size: 12px;
+}
+.intro h1 { margin-bottom: 4px; font-size: 26px; }
+.role { opacity: 0.95; margin-bottom: 8px; }
+
+/* Contact list */
+.contact { list-style: none; font-size: 14px; color: rgba(255,255,255,0.95); }
+.contact li { margin-bottom: 4px; }
+.contact a { color: #fff; text-decoration: underline; }
+
+/* Main container */
+.container {
+  max-width: 900px;
+  margin: 18px auto;
+  padding: 0 12px 48px;
+}
+
+/* Cards/sections */
+.card {
+  background: #fff;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+.card h2 { margin-bottom: 10px; font-size: 18px; color: #0b3b8a; }
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+table th, table td {
+  text-align: left;
+  padding: 8px 6px;
+  border-bottom: 1px solid #eee;
+}
+table thead th { background: #fafafa; }
+
+/* Skills */
+.skills-list { list-style: none; }
+.skills-list li { margin-bottom: 12px; font-size: 14px; }
+.bar {
+  background: #eee;
+  height: 10px;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-top: 6px;
+}
+.bar span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg,#0d6efd,#0049b3);
+}
+
+/* Projects grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+.project {
+  border: 1px solid #e9e9e9;
+  padding: 10px;
+  border-radius: 6px;
+  background: #fff;
+}
+
+/* Job/experience */
+.job h3 { font-size: 16px; margin-bottom: 4px; }
+.muted { color: #666; font-size: 13px; margin-bottom: 8px; }
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 18px 12px;
+  color: #666;
+  font-size: 13px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 640px) {
+  .header-inner { flex-direction: row; gap: 12px; align-items: center; }
+  .intro h1 { font-size: 20px; }
+  .photo { width: 72px; height: 72px; font-size: 11px; }
+}
